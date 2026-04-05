@@ -1,0 +1,2 @@
+print("EggLog is go! 🥚")
+
