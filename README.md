@@ -1,4 +1,4 @@
-# EggLog
+# EggLogs
 
 Data-driven boiled egg timing. Dad + Seb build.
 
